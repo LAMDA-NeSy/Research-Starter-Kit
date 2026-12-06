@@ -75,6 +75,8 @@
 
 </details>
 
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free Model Context Protocol server for searching arXiv preprints, abstracts, and categories without API keys.
+
 ## 致谢
 
 项目得到了陈煜旸、葛凌岳、张逸凯等同学的帮助，也借鉴了以下相关资料：
